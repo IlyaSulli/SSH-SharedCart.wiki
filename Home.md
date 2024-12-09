@@ -15,4 +15,4 @@ NOTE: The corporation in this project does not exist but can be recreated yourse
 
 ### Re-creating and Maintaining the project
 
-- N/A
+- [Maintaining the Codebase using Docker](https://github.com/IlyaSulli/SSH-SharedCart/wiki/maintaining-the-codebase-using-docker)
