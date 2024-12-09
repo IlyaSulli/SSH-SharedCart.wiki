@@ -1,6 +1,6 @@
 **Getting the container on your machine**
 
-_Prequisite: you must have docker desktop on your machine and open with the setting 'Expose daemon on tcp://localhost:2375 without TLS' turned on _
+_Prequisite: you must have docker desktop on your machine and open with the setting 'Expose daemon on tcp://localhost:2375 without TLS' turned on_
 
 - run the command: 'docker pull ghcr.io/ilyasulli/ssh-sharedcart:latest' in your command line
 
