@@ -1,5 +1,3 @@
-# Project Report
-
 Our team chose to implement the Student Smart Homes project for allowing students in the same household order from a supermarket together and split the costs. We specifically chose to follow the implementation detailed in Coll MacCulloch’s EDR. We chose his EDR since it seemed to be the easiest to follow, with clear instructions and suitable milestones. In the end, we implemented sample databases with dummy data from multiple supermarkets, and created a front-end which sent and handled API calls.
 
 To do so, we did need to make some changes to the EDR. Primarily, the EDR was lacking in technical content. And so, during our first meeting, we filled in the blanks from the EDR, including the actual database design, a choice for implementing the database, and a way to connect the front- and back-ends.  We chose not to implement a lifespan system, as this would depend on the user data. We also didn’t feel it was necessary to include spelling checks or sorting in the search feature to validate it as a prototype. However, with these changes, we have shown that all the key features of the EDR work successfully in a basic system, outside of user data. These key features being selecting supermarkets, searching the database, and checking out. This gives us evidence that the design could be moved on beyond a prototype. Especially with the inclusion of scalable features already, such as the choice of database being MongoDB.
@@ -19,20 +17,3 @@ With testing, we chose against using github workflows to create unit tests. This
 In order to allow users to run the server with ease, a dockerfile was created that runs the server through a single command. This file uses Node.js as the base image and copies all the source code from the working directory, building the application by installing the correct dependencies using npm. It then configures the container to expose the required port that is used to listen for requests and then when it is run, it executes the server.js file using Node.js. By using a docker container, it allows the server to connect to the database and accept API requests, operating with little issue and allowing for updates to be pushed to every machine that is running this server without the user needing coding knowledge. A Github workflow was made to automate the creation and publishing of the docker container to Github Container Registry (GHCR), streamlining the development and deployment pipeline.
 
 Towards the end of the project, we implemented a system to log all the API Calls enhancing Observability and creating a recorded history of user interactions. This was achieved through introducing a new MongoDB collection that stores both the timestamp of each API call as well as a string representing the API Call with relevant data (“/getCart/getCartCount/?6749ae96930928d87b893bf9”). To further enhance Observability, we created a new router within Express and Node.js to handle these logs. This router retrieves the data from this new collection and stores it within a JSON file to make it easier to monitor and analyse system activity.
-
-
----
-
-# Gallery
-
-## Shopping
-![Screenshot 2024-12-11 122821](https://github.com/user-attachments/assets/9ac0ad6d-b175-45db-abe4-c52f0e55a9ee)
-![Screenshot 2024-12-11 122716](https://github.com/user-attachments/assets/9af27a0f-4b0b-40cf-aaa5-56d143567267)
-![Screenshot 2024-12-11 122728](https://github.com/user-attachments/assets/98723ce9-822e-4f52-849b-5956d6ec14a7)
-![Screenshot 2024-12-11 125421](https://github.com/user-attachments/assets/5ea661f8-8ae8-419d-a050-b7564bc9ad87)
-![Screenshot 2024-12-11 122738](https://github.com/user-attachments/assets/56d56452-afa2-4a11-a205-3a6c4352d194)
-
-## Cart
-![Screenshot 2024-12-11 122832](https://github.com/user-attachments/assets/49e81e1b-0eba-464a-a417-5c0961063c8e)
-![Screenshot 2024-12-11 124149](https://github.com/user-attachments/assets/c1ae71f3-33c2-4e42-b5c8-98e448d3711a)
-![Screenshot 2024-12-11 124210](https://github.com/user-attachments/assets/2f5c07ef-8bcf-41d7-955e-098f8183c753)
