@@ -1,11 +1,16 @@
-**Getting the container on your machine**
+## Getting the container on your machine
 
-_Prequisite: you must have docker desktop on your machine and open with the setting 'Expose daemon on tcp://localhost:2375 without TLS' turned on_
+> _Prequisite: you must have docker desktop on your machine and open with the setting `Expose daemon on tcp://localhost:2375 without TLS` turned on_
 
-- run the command: 'docker pull ghcr.io/ilyasulli/ssh-sharedcart:latest' in your command line
+- Run the command: 
+```bash
+docker pull ghcr.io/ilyasulli/ssh-sharedcart:latest
+```
 
-- ensure the config.env file is within the server\config file on your local storage of the git repo (the is already in .gitignore)
+- Ensure the `config.env` file is within the `server\config` file on your local storage of the git repo (the is already in `.gitignore`)
 
-- run the command: docker run -p 5500:5500 -v [ABSOLUTE_PATH_TO_GIT_FOLDER_ON_LOCAL_MACHINE]\server\config\:/usr/src/sharedcart/server/config/ ghcr.io/ilyasulli/ssh-sharedcart:latest
-
-- the server will now be running!
+- Run the command: 
+```bash
+docker run -p 5500:5500 -v [ABSOLUTE_PATH_TO_GIT_FOLDER_ON_LOCAL_MACHINE]\server\config\:/usr/src/sharedcart/server/config/ ghcr.io/ilyasulli/ssh-sharedcart:latest
+```
+- The server should now be running. (Use liveserver to run the website portion of it)
