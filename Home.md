@@ -11,7 +11,7 @@ NOTE: The corporation in this project does not exist but can be recreated yourse
 ### Developing the Project
 
 - Selected [Engineering Design Review](https://github.com/IlyaSulli/SSH-SharedCart/wiki/Engineering-Design-Review) (Coll)
-- [Final Report](https://github.com/IlyaSulli/SSH-SharedCart/wiki/Report)
+- [Final Report](https://github.com/IlyaSulli/SSH-SharedCart/wiki/Final-Report)
 
 ### Re-creating and Maintaining the project
 
